@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funny Prank 😂</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #171735, #54258b);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: #29204a;
+  padding: 30px 20px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 0 25px #0006;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+p {
+  font-size: 18px;
+}
+
+button {
+  background: #ff36a5;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e91e8c;
+}
+
+#result {
+  display: none;
+  margin-top: 25px;
+  font-size: 25px;
+  animation: pop 0.5s;
+}
+
+@keyframes pop {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>😂 FUNNY PRANK 😂</h1>
+
+  <p>Are you ready for a surprise?</p>
+
+  <button onclick="showPrank()">
+    CLICK HERE 🎁
+  </button>
+
+  <div id="result">
+    <h2>🤣 GOT YOU!</h2>
+    <p>It's just a prank! 😂</p>
+    <p>Have a nice day ❤️</p>
+  </div>
+</div>
+
+<script>
+function showPrank() {
+  document.getElementById("result").style.display = "block";
+}
+</script>
+
+</body>
+</html>
